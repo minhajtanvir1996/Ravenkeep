@@ -38,6 +38,8 @@ The report of this run is in [sample-run](sample-run/report.md), unedited.
 
 31 automatic tests, run on Linux with Node 22: `npm test`. They cover false quotes, proof for dismissals, undo, paths that try to leave the project, masked secrets, secrets in git history, hostile text in reports, the limits of the live look, and install and uninstall for all four tools.
 
+The install commands in the README were also run against this repository on GitHub: the one-line installer with npm 10 and npm 12, the Claude Code plugin and the Codex plugin. The Antigravity command was not.
+
 ## The four tools
 
 | | Installed for real | Tool lists the skill and agents | A complete run inside the tool |

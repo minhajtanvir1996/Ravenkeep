@@ -15,10 +15,10 @@ That is the whole interface. You get back what was wrong, where, why it happened
 **Every tool on your computer, in one line** (needs [Node](https://nodejs.org) 18 or newer, and [Git](https://git-scm.com)):
 
 ```bash
-npx github:minhajtanvir1996/Ravenkeep
+npx --yes --allow-git=root github:minhajtanvir1996/Ravenkeep
 ```
 
-It copies files into the tools it finds and changes no settings. Restart the tool, open your project, and send the prompt above.
+It copies files into the tools it finds and changes no settings. (`--allow-git=root` lets newer versions of npm fetch this one package from GitHub.) Restart the tool, open your project, and send the prompt above.
 
 <details><summary><b>Or tool by tool</b></summary>
 
@@ -38,7 +38,7 @@ codex plugin add ravenkeep@ravenkeep
 **OpenCode**
 
 ```bash
-npx github:minhajtanvir1996/Ravenkeep install --tool opencode
+npx --yes --allow-git=root github:minhajtanvir1996/Ravenkeep install --tool opencode
 ```
 
 **Antigravity**
@@ -56,7 +56,7 @@ agy plugin install https://github.com/minhajtanvir1996/Ravenkeep
 
 ```text
 Install Ravenkeep for me. Run this command and show me what it prints:
-npx github:minhajtanvir1996/Ravenkeep
+npx --yes --allow-git=root github:minhajtanvir1996/Ravenkeep
 Then tell me how to restart you.
 ```
 </details>

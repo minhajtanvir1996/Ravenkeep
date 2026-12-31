@@ -14,15 +14,14 @@ Ravenkeep দিয়ে এই পুরো প্রজেক্টের স
 
 **এক লাইনে সব টুলে।** কম্পিউটারে [Node](https://nodejs.org) ১৮ বা তার নতুন, আর [Git](https://git-scm.com) থাকতে হবে।
 
-1. টার্মিনাল খুলুন। Windows-এ Start মেনুতে **PowerShell** লিখলেই পাবেন।
+1. টার্মিনাল খুলুন। Windows-এ Start মেনুতে **Command Prompt** লিখলেই পাবেন।
 2. এই লাইনটা পেস্ট করে Enter চাপুন:
 
 ```bash
-npx github:minhajtanvir1996/Ravenkeep
+npx --yes --allow-git=root github:minhajtanvir1996/Ravenkeep
 ```
 
-3. জিজ্ঞেস করলে **y** লিখে Enter চাপুন।
-4. আপনার কোডিং টুলটা বন্ধ করে আবার খুলুন, প্রজেক্ট খুলে উপরের প্রম্পটটা দিন।
+3. আপনার কোডিং টুলটা বন্ধ করে আবার খুলুন, প্রজেক্ট খুলে উপরের প্রম্পটটা দিন।
 
 আপনার কম্পিউটারে যে টুলগুলো আছে, এটা শুধু সেগুলোতে ফাইল কপি করে। কোনো সেটিং বদলায় না।
 
@@ -30,7 +29,7 @@ npx github:minhajtanvir1996/Ravenkeep
 
 ```text
 আমার জন্য Ravenkeep ইনস্টল করো। এই কমান্ডটা চালাও, কী লেখা আসে দেখাও:
-npx github:minhajtanvir1996/Ravenkeep
+npx --yes --allow-git=root github:minhajtanvir1996/Ravenkeep
 তারপর বলো তোমাকে কীভাবে বন্ধ করে আবার খুলব।
 ```
 
@@ -45,25 +44,25 @@ npx github:minhajtanvir1996/Ravenkeep
 **Codex**
 
 ```bash
-npx github:minhajtanvir1996/Ravenkeep install --tool codex
+npx --yes --allow-git=root github:minhajtanvir1996/Ravenkeep install --tool codex
 ```
 
 **OpenCode**
 
 ```bash
-npx github:minhajtanvir1996/Ravenkeep install --tool opencode
+npx --yes --allow-git=root github:minhajtanvir1996/Ravenkeep install --tool opencode
 ```
 
 **Antigravity**
 
 ```bash
-npx github:minhajtanvir1996/Ravenkeep install --tool antigravity
+npx --yes --allow-git=root github:minhajtanvir1996/Ravenkeep install --tool antigravity
 ```
 
 তুলে ফেলতে চাইলে:
 
 ```bash
-npx github:minhajtanvir1996/Ravenkeep uninstall
+npx --yes --allow-git=root github:minhajtanvir1996/Ravenkeep uninstall
 ```
 
 ## প্রম্পট দেওয়ার পর কী হয়
