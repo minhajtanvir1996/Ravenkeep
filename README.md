@@ -128,6 +128,8 @@ Reports land in `.ravenkeep/report/`, which git ignores: a page to read (`report
 | Reviewers cannot change files | enforced | enforced | by instruction | by instruction |
 | Start with | `/ravenkeep` | `/ravenkeep` | `$ravenkeep` | `/ravenkeep` |
 
+Installed as a Claude Code plugin, the command is `/ravenkeep:ravenkeep`. Asking in plain words works everywhere.
+
 "Enforced" means that the tool itself takes the editing tools away from the reviewing agents. In the other two, turn on the tool's own read-only or sandbox mode if you review code that you do not trust. In a tool without helper agents, one agent plays every role in turn, which works but catches less.
 
 ## Please read this
