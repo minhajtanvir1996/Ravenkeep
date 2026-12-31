@@ -1,0 +1,30 @@
+{
+  "name": "ravenkeep",
+  "version": "1.0.0",
+  "description": "An AI security team for your codebase. One prompt: specialist agents hunt for vulnerabilities, a lead agent verifies every finding, and a fix team repairs and retests. For Claude Code, Codex, OpenCode and Antigravity.",
+  "author": {
+    "name": "Minhajul Abadin, Raven Communication",
+    "url": "https://github.com/minhajtanvir1996"
+  },
+  "homepage": "https://github.com/minhajtanvir1996/Ravenkeep",
+  "repository": "https://github.com/minhajtanvir1996/Ravenkeep",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "ai-agents",
+    "code-review",
+    "vulnerability",
+    "claude-code",
+    "codex",
+    "opencode",
+    "antigravity",
+    "agent-skills",
+    "multi-agent"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Ravenkeep",
+    "shortDescription": "An AI security team that finds, debates, fixes and retests",
+    "category": "Security"
+  }
+}

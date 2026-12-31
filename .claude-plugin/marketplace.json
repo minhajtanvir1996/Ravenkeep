@@ -1,0 +1,17 @@
+{
+  "name": "ravenkeep",
+  "owner": {
+    "name": "Minhajul Abadin, Raven Communication"
+  },
+  "metadata": {
+    "description": "Ravenkeep, an AI security team for your codebase"
+  },
+  "plugins": [
+    {
+      "name": "ravenkeep",
+      "source": "./",
+      "description": "An AI security team for your codebase. One prompt: specialist agents hunt for vulnerabilities, a lead agent verifies every finding, and a fix team repairs and retests. For Claude Code, Codex, OpenCode and Antigravity.",
+      "category": "security"
+    }
+  ]
+}

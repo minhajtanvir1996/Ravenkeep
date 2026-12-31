@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ravenkeep"
+  short_description: "An AI security team that finds, debates, fixes and retests"
+  brand_color: "#3B4A8F"
+  default_prompt: "Use $ravenkeep to test the security of this whole project and fix what is really wrong."
+policy:
+  allow_implicit_invocation: true

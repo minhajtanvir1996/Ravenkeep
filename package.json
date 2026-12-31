@@ -1,0 +1,15 @@
+{
+  "name": "ravenkeep",
+  "version": "1.0.0",
+  "description": "An AI security team for your codebase. One prompt: specialist agents hunt for vulnerabilities, a lead agent verifies every finding, and a fix team repairs and retests. For Claude Code, Codex, OpenCode and Antigravity.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Minhajul Abadin, Raven Communication",
+  "homepage": "https://github.com/minhajtanvir1996/Ravenkeep",
+  "repository": { "type": "git", "url": "git+https://github.com/minhajtanvir1996/Ravenkeep.git" },
+  "bin": { "ravenkeep": "bin/ravenkeep.mjs" },
+  "engines": { "node": ">=18" },
+  "files": ["bin", "skills", "agents", "platforms", ".claude-plugin", ".antigravity-plugin", ".codex-plugin", ".agents"],
+  "scripts": { "build": "node tools/build.mjs", "check": "node tools/build.mjs --check", "test": "node tools/build.mjs --check && node --test tests/*.test.mjs" },
+  "keywords": ["security", "ai-agents", "code-review", "vulnerability", "claude-code", "codex", "opencode", "antigravity", "agent-skills", "multi-agent"]
+}
